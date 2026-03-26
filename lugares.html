@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugares Favoritos - Raul</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .banner {
+            /* Imagen real del Monte Fuji y una pagoda para el banner */
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('https://images.pexels.com/photos/1829980/pexels-photo-1829980.jpeg?auto=compress&cs=tinysrgb&w=1200') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .card-img-top-fixed {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="banner">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Mi Lugar Favorito: Japón</h1>
+            <p class="lead">La cuna de la tecnología, el anime y la gastronomía</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Raul Dev</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos Personales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hobbies.html">Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mascotas.html">Mascotas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deporte.html">Deporte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comida.html">Comida Favorita</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lugares.html">Lugares Favoritos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2 mb-4">¿Por qué Japón?</h2>
+            
+            <div class="row align-items-center mb-5">
+                <div class="col-md-7">
+                    <h3>Tecnología y Cultura Pop (Akihabara)</h3>
+                    <p>Como futuro Ingeniero en Sistemas Computacionales y fan de los videojuegos, Japón es un destino de ensueño. Tokio, y específicamente el barrio de Akihabara, es el epicentro mundial de la electrónica, el hardware y la cultura *geek*.</p>
+                    <p>Además, al ser seguidor del anime y mangas como Jujutsu Kaisen, visitar los lugares reales que inspiran estas obras, así como los centros arcade, hace que Japón sea mi destino número uno.</p>
+                    <a href="https://www.japan.travel/en/au/experience/culture/japan-a-technological-tour/" target="_blank" class="btn btn-outline-secondary">Ruta tecnologica</a>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded shadow-sm" alt="Ciudad de Tokio y Akihabara">
+                </div>
+            </div>
+
+            <div class="row align-items-center flex-md-row-reverse mb-4">
+                <div class="col-md-7">
+                    <h3>Tradición, Paz y Naturaleza</h3>
+                    <p>Japón no solo es luces de neón. El contraste con su lado tradicional en ciudades como Kioto es fascinante. Los templos milenarios, los jardines zen y los santuarios escondidos entre la naturaleza ofrecen una tranquilidad única.</p>
+                    <p>Poder disfrutar de mi comida favorita, el sushi, preparado por auténticos maestros en un mercado local, mientras se respira el respeto y la disciplina de la sociedad japonesa, es algo que definitivamente quiero vivir.</p>
+                    <a href="https://kyoto.travel/es/discover/" target="_blank" class="btn btn-outline-secondary">Descubre Kioto</a>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.pexels.com/photos/1822605/pexels-photo-1822605.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid rounded shadow-sm" alt="Calle tradicional japonesa en Kioto">
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2">Guía de Viaje: Destino Japón</h2>
+            <div class="row mt-4">
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/3408354/pexels-photo-3408354.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Tren bala Shinkansen en Japón">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Moviéndote en el Shinkansen</h4>
+                            <p class="card-text">Conoce todo sobre el Japan Rail Pass (JR Pass). La forma más rápida, tecnológica y económica de viajar por todo el país en los famosos trenes bala a más de 300 km/h.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/1440476/pexels-photo-1440476.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Flores de cerezo Sakura">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Temporada de Sakura 2026</h4>
+                            <p class="card-text">Las fechas estimadas para el florecimiento de los cerezos han sido publicadas. Descubre cuáles son los mejores parques en Tokio para hacer el tradicional "Hanami".</p>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/1727684/pexels-photo-1727684.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Luces de neón y anuncios en la calle japonesa">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Nuevas Atracciones Otaku</h4>
+                            <p class="card-text">Desde el parque temático de Super Nintendo hasta las nuevas exposiciones inmersivas de anime. Todo lo que no te puedes perder si eres fan de la cultura pop japonesa.</p>
+                           
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2">© 2026 Diseñado por Raul - Ingeniería en Sistemas Computacionales</p>
+            <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-sm">Visita mi GitHub / Red Social</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

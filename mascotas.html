@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mascotas - Raul</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1200&auto=format&fit=crop') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        /* Clase para asegurar que todas las imágenes de las tarjetas tengan el mismo tamaño */
+        .card-img-top-fixed {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="banner">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Mis Mascotas Favoritas</h1>
+            <p class="lead">El fascinante mundo de los gatos y su compañía</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Raul Dev</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos Personales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hobbies.html">Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="mascotas.html">Mascotas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deporte.html">Deporte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comida.html">Comida Favorita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lugares.html">Lugares Favoritos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2 mb-4">¿Por qué los gatos?</h2>
+            
+            <div class="row align-items-center mb-4">
+                <div class="col-md-7">
+                    <h3>Independencia y Cariño</h3>
+                    <p>El gato doméstico (<em>Felis silvestris catus</em>) es mi mascota favorita. Son animales sumamente inteligentes, ágiles y con una personalidad única. A diferencia de otras mascotas, los gatos tienen un equilibrio perfecto entre ser cariñosos con sus dueños y mantener una gran independencia.</p>
+                    <p>Se comunican de formas muy complejas, utilizando no solo vocalizaciones como el maullido o el reconfortante ronroneo, sino también un extenso lenguaje corporal a través de su cola y orejas.</p>
+                    <a href="https://www.purina.es/encuentra-mascota/razas-de-gato" target="_blank" class="btn btn-outline-secondary">Conoce Mas Gatos</a>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded shadow-sm" alt="Gato curioso">
+                </div>
+            </div>
+
+            <div class="row align-items-center mb-4 flex-md-row-reverse">
+                <div class="col-md-7">
+                    <h3>Compañeros Ideales</h3>
+                    <p>Son excelentes mascotas para la vida moderna. Suelen adaptarse maravillosamente a la vida en interiores, ya sea en casas grandes o apartamentos. Además, son extremadamente limpios gracias a su hábito de acicalamiento constante.</p>
+                    <p>Tener un gato también ha demostrado tener beneficios para la salud humana, como la reducción del estrés y la ansiedad al escuchar su ronroneo.</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded shadow-sm" alt="Gato durmiendo tranquilamente">
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2">Blog Felino: Últimas Noticias</h2>
+            <div class="row mt-4">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&w=600&auto=format&fit=crop" class="card-img-top card-img-top-fixed" alt="Gato comiendo saludablemente">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Nutrición esencial para tu gato</h4>
+                            <p class="card-text">Expertos veterinarios comparten las nuevas recomendaciones sobre la alimentación húmeda y seca para prevenir enfermedades renales en felinos domésticos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=600&auto=format&fit=crop" class="card-img-top card-img-top-fixed" alt="Gatos jugando">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Comprendiendo su comportamiento</h4>
+                            <p class="card-text">Un nuevo estudio revela qué significa realmente cuando tu gato te trae "regalos" o por qué prefieren las cajas de cartón antes que sus camas.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=600&auto=format&fit=crop" class="card-img-top card-img-top-fixed" alt="Gato en busca de hogar">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Campaña de Adopción 2026</h4>
+                            <p class="card-text">Refugios locales anuncian un evento masivo para buscar hogar a cientos de gatos rescatados. Conoce los requisitos y cómo puedes ayudar.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2">© 2026 Diseñado por Raul - Ingeniería en Sistemas Computacionales</p>
+            <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-sm">Visita mi GitHub / Red Social</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

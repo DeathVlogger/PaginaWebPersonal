@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comida Favorita - Raul</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .banner {
+            /* Imagen real de sushi para el banner */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://images.pexels.com/photos/1050856/pexels-photo-1050856.jpeg?auto=compress&cs=tinysrgb&w=1200') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .card-img-top-fixed {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="banner">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Mi Comida Favorita: Sushi</h1>
+            <p class="lead">Un viaje a la gastronomía y cultura japonesa</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Raul Dev</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos Personales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hobbies.html">Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mascotas.html">Mascotas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deporte.html">Deporte</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="comida.html">Comida Favorita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lugares.html">Lugares Favoritos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2 mb-4">El Arte del Sushi</h2>
+            
+            <div class="row align-items-center mb-5">
+                <div class="col-md-7">
+                    <h3>Sabor y Tradición</h3>
+                    <p>El sushi es un plato típico de origen japonés basado en arroz aderezado con vinagre, azúcar y sal, combinado con otros ingredientes como pescados crudos, mariscos y verduras. Es, sin duda, el platillo que más disfruto.</p>
+                    <p>Lo que más me gusta del sushi es la increíble variedad de combinaciones que existen y cómo un plato aparentemente sencillo requiere tanta técnica y precisión para lograr el equilibrio perfecto de sabores.</p>
+                    <a href="https://deigoramen.com.mx/" target="_blank" class="btn btn-outline-secondary">Comida recomendada</a>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid rounded shadow-sm" alt="Rollo de sushi servido en plato tradicional">
+                </div>
+            </div>
+
+            <div class="row align-items-center flex-md-row-reverse mb-4">
+                <div class="col-md-7">
+                    <h3>Mis Variedades Preferidas</h3>
+                    <p>Aunque me gusta probar de todo, tengo una inclinación especial por los <em>Makis</em> (los clásicos rollos envueltos en alga nori) y los <em>Nigiris</em> (las pequeñas porciones de arroz cubiertas por cortes finos de pescado fresco, como salmón o atún).</p>
+                    <p>Acompañar estos platillos con un poco de salsa de soja, wasabi y jengibre encurtido eleva completamente la experiencia gastronómica.</p>
+                    
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid rounded shadow-sm" alt="Gran variedad de sushi en bandeja de madera">
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-primary border-bottom pb-2">Blog Culinario: Novedades del Sushi</h2>
+            <div class="row mt-4">
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/1148086/pexels-photo-1148086.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Chef preparando sushi">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Secretos de un Itamae</h4>
+                            <p class="card-text">Entrevista exclusiva con un chef tradicional de sushi (Itamae) donde nos revela por qué el lavado del arroz es el paso más crítico de toda la receta.</p>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/1908674/pexels-photo-1908674.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Ingredientes para hacer sushi">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Sushi Casero: Guía para Principiantes</h4>
+                            <p class="card-text">¿Quieres intentar hacer sushi en casa? Te compartimos los ingredientes esenciales, las herramientas necesarias y cómo enrollar tu primer Maki sin que se desarme.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.pexels.com/photos/884596/pexels-photo-884596.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top card-img-top-fixed" alt="Pescado fresco saludable">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Beneficios Nutricionales</h4>
+                            <p class="card-text">Además de delicioso, el sushi es rico en Omega-3 gracias al pescado fresco y aporta yodo a través del alga nori. Conoce por qué es una excelente opción para tu dieta.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2">© 2026 Diseñado por Raul - Ingeniería en Sistemas Computacionales</p>
+            <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-sm">Visita mi GitHub</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
